@@ -1,0 +1,6 @@
+{
+  "name": "CyberForge",
+  "description": "The Duolingo for Cybersecurity. Learn real-world cybersecurity, cryptography, and defense concepts through bite-sized, interactive challenges.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
